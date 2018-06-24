@@ -10,3 +10,52 @@ Project Jupyter's operating philosophy is to support interactive data science an
 
 Jupyter is a good platform to show the code and show the instruction. It can easily show the plot as well, which is very convenience for the instructor. Especially, Jupyter can change its kernel, which means it can support many
 different computer language, not only `python` but also `MATLAB`, `R`, `Java`, etc.  
+
+# How to set up the Jupyter Development Environment in Your RaspberryPI (Also Debian/Ubuntu/macOS)
+
+[![Screenshot 2018-06-24 at 11.19.30 PM.png](https://i.loli.net/2018/06/24/5b2fb69e0af97.png)](https://i.loli.net/2018/06/24/5b2fb69e0af97.png)
+
+It is not very difficult for you to set up the DE, you can follow the direction of the <a href="https://jupyter.readthedocs.io/en/latest/">Jupyter's Site</a> (Jupyter metapackage for installation, docs and chat) with installed Anaconda. **Or**, following the following steps using `pip3`
+
+## Install `Python` and `pip3`
+
+### Install `Python`
+
+If you use the The Rasbian Sketch ISO, it has installed `Python2` and `Python3` ahead.  Check your Python's version with command: `Python2 -V' for `Python2` and `Python3 -V` for `Python3`.
+
+*If your system did not install `Python2` or `Python3` advance, you can install `Python` manually: `sudo apt-get install python` for `Python2` or `sudo apt-get install python3` for `Python3`*
+
+**I highly recommend you to use `Python3`, there are a few minor downsides, such as very slightly worse library support and the fact that some current Linux distributions and Macs still use 2.x as default, but as a language Python 3.x is definitely mature and ready for use.**
+
+*I will use `Python3` for the following article.*
+
+### Install `pip3`
+
+If you have `Python3` already, it is easy  for you to  install `pip3` :
+* First, you have to update: `sudo apt-get update`, this can downloads the package lists from the repositories and "updates" them to get information on the newest versions of packages and their dependencies.
+
+* Second, `sudo apt-get install python3-pip`, this can install the `pip3` into you raspi.
+
+### Install Jupyter 
+
+* Before we install Jupyter, we have to check if we have install some necessary packages: `matplotlib`, `numpy` and `scipy`: 
+```
+sudo su -
+apt-get update
+apt-get install python3-matplotlib
+apt-get install python3-scipy
+pip3 install --upgrade pip
+```
+**type these commands line by line**
+
+* After installed those packages, we have to reboot and make them take effect. Type `reboot`.
+
+* Just like what we did in the previous step but not exactly the same, we don't use `apt-get` to install Jupyter: we just type `sudo pip3 install jupyter`. **I believe these operations can work!**
+
+* Check if the Jupyter whether it has been installed successfully or not, type `jupyter-notebook`. If the broker jump out a page:
+
+[![Screenshot 2018-06-24 at 11.16.32 PM.png](https://i.loli.net/2018/06/24/5b2fb616cf684.png)](https://i.loli.net/2018/06/24/5b2fb616cf684.png)
+
+**Congratulations!** You have installed the Jupyter in your device. 
+
+### Set Up your Jupyter 
