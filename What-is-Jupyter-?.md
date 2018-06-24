@@ -21,7 +21,7 @@ It is not very difficult for you to set up the DE, you can follow the direction 
 
 ### Install `Python`
 
-If you use the The Rasbian Sketch ISO, it has installed `Python2` and `Python3` ahead.  Check your Python's version with command: `Python2 -V' for `Python2` and `Python3 -V` for `Python3`.
+If you use the The Rasbian Stretch ISO, it has installed `Python2` and `Python3` ahead.  Check your Python's version with command: `Python2 -V' for `Python2` and `Python3 -V` for `Python3`.
 
 *If your system did not install `Python2` or `Python3` advance, you can install `Python` manually: `sudo apt-get install python` for `Python2` or `sudo apt-get install python3` for `Python3`*
 
