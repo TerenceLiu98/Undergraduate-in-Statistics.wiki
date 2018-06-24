@@ -93,5 +93,7 @@ c.NotebookApp.port = 9999
 
 ## Reference: 
 
-1. http://jupyter-notebook.readthedocs.io/en/stable/index.html
-2. http://www.instructables.com/id/Jupyter-Notebook-on-Raspberry-Pi/
+1. http://jupyter.org
+2. https://en.wikipedia.org/wiki/Project_Jupyter
+3. http://jupyter-notebook.readthedocs.io/en/stable/index.html
+4. http://www.instructables.com/id/Jupyter-Notebook-on-Raspberry-Pi/
