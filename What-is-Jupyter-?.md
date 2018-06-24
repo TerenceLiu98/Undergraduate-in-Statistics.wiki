@@ -59,3 +59,39 @@ pip3 install --upgrade pip
 **Congratulations!** You have installed the Jupyter in your device. 
 
 ### Set Up your Jupyter 
+
+If you use raspi like me, you won't want to use the GUI of the raspi, then you have to run a notebook sever: 
+> The Jupyter notebook web application is based on a server-client structure. The notebook server uses a two-process kernel architecture based on ZeroMQ, as well as Tornado for serving HTTP requests.
+
+First, `jupyter notebook --generate -config` to create a config files. Then, `jupyter notebook password`, you can set a password for your jupyter notebook. Just looks like this:
+
+```
+pi@raspi2:~ $ jupyter notebook --generate-config
+Writing default config to: /home/pi/.jupyter/jupyter_notebook_config.py
+jupyter notebook password
+pi@raspi2:~ $ jupyter notebook --generate-config
+Writing default config to: /home/pi/.jupyter/jupyter_notebook_config.py
+pi@raspi2:~ $ jupyter notebook password
+Enter password: 
+Verify password: 
+[NotebookPasswordApp] Wrote hashed password to /home/pi/.jupyter/jupyter_notebook_config.json
+```
+**Attention! When you type the password, the password is invisible**
+
+If this is a real Jupyter Server, I mean you have a IP address for it, you better to use SSL with a web certificate, so that your hashed password is not sent unencrypted by your browser. You can find more information in <a href="http://jupyter-notebook.readthedocs.io/en/stable/public_server.html">Use SSL</a>
+
+Also, you have to make all ip can use your server. Go to `~/.jupyter` and edit in jupyter_notebook_config.py is the following:
+```
+# Set ip to '*' to bind on all interfaces (ips) for the public server
+c.NotebookApp.ip = '*'
+# It is good to you to turn off `open browser` automatically 
+c.NotebookApp.open_browser = False
+# It is a good idea to set a known, fixed port for server access
+c.NotebookApp.port = 9999
+```
+*Use `vim` or `nano` to edit files in terminal is a good idea. For installing `vim`, type: `sudo apt-get install vim`*
+
+## Reference: 
+
+1. http://jupyter-notebook.readthedocs.io/en/stable/index.html
+2. http://www.instructables.com/id/Jupyter-Notebook-on-Raspberry-Pi/
