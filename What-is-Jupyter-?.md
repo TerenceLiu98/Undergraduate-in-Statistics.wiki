@@ -63,7 +63,7 @@ pip3 install --upgrade pip
 If you use raspi like me, you won't want to use the GUI of the raspi, then you have to run a notebook sever: 
 > The Jupyter notebook web application is based on a server-client structure. The notebook server uses a two-process kernel architecture based on ZeroMQ, as well as Tornado for serving HTTP requests.
 
-First, `jupyter notebook --generate -config` to create a config files. Then, `jupyter notebook password`, you can set a password for your jupyter notebook. Just looks like this:
+First, `jupyter notebook --generate-config` to create a config files. Then, `jupyter notebook password`, you can set a password for your jupyter notebook. Just looks like this:
 
 ```
 pi@raspi2:~ $ jupyter notebook --generate-config
