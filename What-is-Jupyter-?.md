@@ -91,6 +91,28 @@ c.NotebookApp.port = 9999
 ```
 *Use `vim` or `nano` to edit files in terminal is a good idea. For installing `vim`, type: `sudo apt-get install vim`*
 
+## Install other Kernel 
+
+Kernel Zero is IPython, which you can get through ipykernel, and is still a dependency of jupyter. The IPython kernel can be thought of as a reference implementation, as CPython is for Python.
+
+We can check the <a href="https://github.com/jupyter/jupyter/wiki/Jupyter-kernels"> list </a> if you want to change the kernel.
+
+### Install Jupyter-c-kernel
+
+You can follow the steps in <a href="https://github.com/brendan-rius/jupyter-c-kernel"> jupyter-c-kernel </a>
+**Notice**, if you are not in a root, you will see this: 
+```
+$pip3 install jupyter-c-kernel
+
+#you will see : Could not install packages due to an EnvironmentError: [Errno 13] Permission denied: '/usr/local/lib/python3.5/dist-packages/jupyter_c_kernel'
+Consider using the `--user` option or check the permissions.
+```
+You should type `pip3 install jupyter-c-kernel --user` and `sudo pip3 install jupyter-c-kernel`
+Then, you should type `jupyter_c_kernel --user` 
+
+### Install Octave Kernel 
+
+
 ## Reference: 
 
 1. http://jupyter.org
