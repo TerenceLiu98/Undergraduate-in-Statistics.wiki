@@ -112,6 +112,21 @@ Then, you should type `jupyter_c_kernel --user`
 
 ### Install Octave Kernel 
 
+**(Only for linux)**First, we have to check whether the Octave is installed or not. Type:`which Octave`. If your device has no output. Please install the Octave follow this direction:
+
+``` shell
+sudo apt-get update
+sudo apt-get install Octave 
+```
+Also, you have to install metakernel before you install Octave-kernel: `sudo pip3 install metakernel`
+
+It is recommended that you also install `gnuplot` support in Octave for inline plotting.
+To install via pip: `pip3 install octave_kernel`, if you want to install for your private environment,
+ add `--user`: `sudo pip3 install octave_kernel --user`
+
+
+
+
 
 ## Reference: 
 
